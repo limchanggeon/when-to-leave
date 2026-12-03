@@ -275,6 +275,7 @@ export const ko = {
     links: {
       home: '홈',
       how: '어떻게 동작하나',
+      leave: '퇴근시간 계산기',
       tour: '사용법',
       login: '로그인',
       myPage: '마이페이지',

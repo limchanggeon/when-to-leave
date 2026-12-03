@@ -276,6 +276,7 @@ export const en: I18nShape = {
     links: {
       home: 'Home',
       how: 'How it works',
+      leave: 'Leave-work calculator',
       tour: 'How to use',
       login: 'Sign in',
       myPage: 'My page',
