@@ -271,7 +271,6 @@ export const ja: I18nShape = {
     links: {
       home: 'ホーム',
       how: '仕組み',
-      leave: '退勤時間計算機',
       tour: '使い方',
       login: 'ログイン',
       myPage: 'マイページ',

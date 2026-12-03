@@ -63,7 +63,6 @@ export function SiteFooter({ t, onHowTo }: { t: I18nShape; onHowTo?: () => void 
           <h2 className="sitefooter__head">{t.footerNav.trip}</h2>
           <Link to="/">{l.home}</Link>
           <a href="/#how">{l.how}</a>
-          <Link to="/leave">{l.leave}</Link>
           {/* 사용법은 홈에 얹힌 스포트라이트라, 그 화면에서만 열 수 있다 */}
           {onHowTo && (
             <button type="button" className="sitefooter__linkbtn" onClick={onHowTo}>

@@ -26,7 +26,6 @@ const MyPage = page(() => import('./pages/MyPage'), 'MyPage')
 const PrivacyPage = page(() => import('./pages/PrivacyPage'), 'PrivacyPage')
 const AdminPage = page(() => import('./pages/AdminPage'), 'AdminPage')
 const SettingsPage = page(() => import('./pages/SettingsPage'), 'SettingsPage')
-const LeavePage = page(() => import('./pages/LeavePage'), 'LeavePage')
 
 /**
  * 앱의 화면 이동 막대. 웹에서는 아무것도 그리지 않는다.
@@ -98,7 +97,6 @@ export default function App() {
               <Route path="/auth/kakao/callback" element={<KakaoCallbackPage />} />
               <Route path="/me" element={<MyPage />} />
               <Route path="/privacy" element={<PrivacyPage />} />
-              <Route path="/leave" element={<LeavePage />} />
               {/* 앱에서만 여는 화면. 웹은 같은 내용을 머리와 발치가 나눠 들고 있다 */}
               <Route path="/settings" element={<SettingsPage />} />
               {/* 관리자가 아니면 서버가 404 를 준다 — 화면 자체는 누구나 열 수 있지만 아무것도 안 보인다 */}
