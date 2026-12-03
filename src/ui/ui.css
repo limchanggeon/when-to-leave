@@ -1608,5 +1608,5 @@ button.wall__go { border: 0; cursor: pointer; font-family: inherit; }
 .leave__form input { font: inherit; font-size: 1.1rem; font-weight: 600; color: var(--ink); padding: var(--sp-2) var(--sp-3); border: 1px solid var(--rule, #C2CAD4); border-radius: var(--radius-md); background: transparent; min-width: 8rem; }
 .leave__result { margin-top: var(--sp-8); }
 .leave__label { margin: 0; font-size: 0.9rem; font-weight: 700; color: var(--ink-soft); }
-.leave__time { margin: 0; font-size: clamp(3.5rem, 12vw, 6rem); font-weight: 800; line-height: 1.05; color: var(--brand); }
+.leave__time { margin: 0; font-size: clamp(2.6rem, 10vw, 5rem); font-weight: 800; line-height: 1.05; color: var(--brand); }
 .leave__left { margin: var(--sp-2) 0 0; font-size: 1.15rem; font-weight: 700; }

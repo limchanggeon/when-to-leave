@@ -7,6 +7,5 @@ export function todayAt(hhmm: string, now: Date): Date | null {
   return d
 }
 
-/** 출근 시각에 근무·휴게 시간(분)을 더한 퇴근 시각. 자정을 넘기면 다음 날 시각이 된다. */
-export const leaveAt = (start: Date, workMin: number, breakMin: number): Date =>
-  new Date(start.getTime() + (workMin + breakMin) * 60_000)
+/** 퇴근 시각까지 남은 분(올림). 이미 지났으면 0 이하. */
+export const minutesLeft = (end: Date, now: Date): number => Math.ceil((end.getTime() - now.getTime()) / 60_000)

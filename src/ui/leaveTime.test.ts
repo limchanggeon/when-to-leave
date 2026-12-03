@@ -1,16 +1,14 @@
 import { expect, it } from 'vitest'
-import { leaveAt, todayAt } from './leaveTime'
+import { minutesLeft, todayAt } from './leaveTime'
 
-const now = new Date(2026, 11, 3, 10, 0)
+const now = new Date(2026, 11, 3, 15, 38, 20)
 
-it('9시 출근, 8시간 근무에 점심 1시간이면 18시 퇴근', () => {
-  const end = leaveAt(todayAt('09:00', now)!, 8 * 60, 60)
-  expect([end.getDate(), end.getHours(), end.getMinutes()]).toEqual([3, 18, 0])
+it('18시 퇴근이면 2시간 22분(142분) 남는다 — 초는 올림', () => {
+  expect(minutesLeft(todayAt('18:00', now)!, now)).toBe(142)
 })
 
-it('밤 근무는 다음 날로 넘어간다', () => {
-  const end = leaveAt(todayAt('22:30', now)!, 8 * 60, 30)
-  expect([end.getDate(), end.getHours(), end.getMinutes()]).toEqual([4, 7, 0])
+it('이미 지난 퇴근 시각은 0 이하', () => {
+  expect(minutesLeft(todayAt('09:00', now)!, now)).toBeLessThanOrEqual(0)
 })
 
 it('형식이 틀린 시각은 null', () => {
